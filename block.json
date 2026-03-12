@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "filtergate/filter",
+  "title": "FilterGate",
+  "category": "widgets",
+  "icon": "filter",
+  "description": "Your gateway to filtered content - Navigate and search posts with category filtering",
+  "textdomain": "filtergate",
+  "editorScript": "filtergate-block-editor",
+  "editorStyle": "filtergate-editor-style",
+  "style": "filtergate-style",
+  "attributes": {
+    "includedCategories": {
+      "type": "array",
+      "default": []
+    },
+    "postType": {
+      "type": "string",
+      "default": "post"
+    },
+    "postsPerPage": {
+      "type": "number",
+      "default": 12
+    },
+    "displayStyle": {
+      "type": "string",
+      "default": "grid"
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCategoryFilter": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "align": [
+      "full",
+      "wide"
+    ]
+  },
+  "render": "file:./render.php"
+}

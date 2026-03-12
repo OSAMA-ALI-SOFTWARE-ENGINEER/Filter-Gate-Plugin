@@ -1,0 +1,171 @@
+/**
+ * FilterGate - Block Editor Styles
+ *
+ * @package FilterGate
+ */
+
+.wp-block-filtergate-filter {
+	margin: 1.5em 0;
+}
+
+.filtergate-block-settings {
+	padding: 0;
+}
+
+.filtergate-block-settings__section {
+	margin-bottom: 1.5em;
+	padding-bottom: 1.5em;
+	border-bottom: 1px solid #ddd;
+}
+
+.filtergate-block-settings__section:last-child {
+	border-bottom: none;
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+.filtergate-block-settings__label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.5em;
+	font-size: 13px;
+}
+
+.filtergate-block-settings__description {
+	font-size: 12px;
+	color: #666;
+	margin-top: 0.25em;
+	margin-bottom: 0.5em;
+}
+
+.filtergate-category-select {
+	width: 100%;
+}
+
+.filtergate-category-select.components-base-control__field {
+	margin: 0;
+}
+
+.filtergate-category-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.5em;
+	margin-top: 0.5em;
+}
+
+@media (max-width: 782px) {
+	.filtergate-category-list {
+		grid-template-columns: 1fr;
+	}
+}
+
+.filtergate-category-item {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	padding: 0.5em;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	background-color: #fafafa;
+}
+
+.filtergate-category-item input[type="checkbox"] {
+	margin: 0;
+}
+
+.filtergate-category-item label {
+	flex: 1;
+	margin: 0;
+	font-size: 13px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.filtergate-category-item input[type="checkbox"]:focus + label {
+	outline: 1px solid #0073aa;
+}
+
+.filtergate-selected-categories {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+	margin-top: 0.5em;
+}
+
+.filtergate-selected-categories__badge {
+	display: inline-block;
+	padding: 0.25em 0.75em;
+	background-color: #0073aa;
+	color: white;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 500;
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.filtergate-selected-categories__badge button {
+	background: none;
+	border: none;
+	color: white;
+	cursor: pointer;
+	padding: 0;
+	line-height: 1;
+	font-size: 14px;
+}
+
+.filtergate-selected-categories__badge button:hover {
+	opacity: 0.8;
+}
+
+.filtergate-block-settings__radio-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5em;
+	margin-top: 0.5em;
+}
+
+.filtergate-block-settings__radio-item {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.filtergate-block-settings__radio-item input[type="radio"] {
+	margin: 0;
+	cursor: pointer;
+}
+
+.filtergate-block-settings__radio-item label {
+	margin: 0;
+	font-size: 13px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.filtergate-block-settings__toggle {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	margin-top: 0.5em;
+}
+
+.components-toggle-control {
+	margin: 0 !important;
+}
+
+/* Block placeholder */
+.wp-block-filtergate-filter.components-placeholder {
+	padding: 2em;
+	text-align: center;
+	background-color: #f5f5f5;
+	border: 1px dashed #999;
+	border-radius: 3px;
+}
+
+.wp-block-filtergate-filter.components-placeholder p {
+	margin: 0;
+	font-size: 13px;
+	color: #666;
+}
